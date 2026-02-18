@@ -68,6 +68,7 @@ public class DataProviderDemo2 extends BaseClass  {
         Object[][] credentials = {{"standard_user", "secret_sauce"}
         };
 
+
         return credentials;
     }
 }

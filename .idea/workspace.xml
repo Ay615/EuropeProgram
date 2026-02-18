@@ -70,7 +70,7 @@
       <recent name="com.unitedcoder.csv" />
     </key>
   </component>
-  <component name="RunManager" selected="TestNG.DataProviderDemo2 (2)">
+  <component name="RunManager" selected="TestNG.DataProviderDemo2 (1)">
     <configuration name="DataProviderDemo1 (1)" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="SeleniumJavaTests" />
       <extension name="coverage">
@@ -105,7 +105,7 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="DataProviderDemo1.loginTest" type="TestNG" temporary="true" nameIsGenerated="true">
+    <configuration name="DataProviderDemo2 (1)" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="SeleniumJavaTests" />
       <extension name="coverage">
         <pattern>
@@ -114,9 +114,8 @@
         </pattern>
       </extension>
       <option name="PACKAGE_NAME" value="testngframework" />
-      <option name="MAIN_CLASS_NAME" value="testngframework.DataProviderDemo1" />
-      <option name="METHOD_NAME" value="loginTest" />
-      <option name="TEST_OBJECT" value="METHOD" />
+      <option name="MAIN_CLASS_NAME" value="testngframework.DataProviderDemo2" />
+      <option name="TEST_OBJECT" value="CLASS" />
       <properties />
       <listeners />
       <method v="2">
@@ -158,19 +157,19 @@
       </method>
     </configuration>
     <list>
+      <item itemvalue="TestNG.DataProviderDemo2 (1)" />
       <item itemvalue="TestNG.DataProviderDemo2 (2)" />
       <item itemvalue="TestNG.DataProviderDemo1" />
       <item itemvalue="TestNG.DataProviderDemo1 (1)" />
-      <item itemvalue="TestNG.DataProviderDemo1.loginTest" />
       <item itemvalue="TestNG.DataProviderDemo2" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="TestNG.DataProviderDemo2 (1)" />
         <item itemvalue="TestNG.DataProviderDemo2 (2)" />
         <item itemvalue="TestNG.DataProviderDemo1" />
         <item itemvalue="TestNG.DataProviderDemo1 (1)" />
         <item itemvalue="TestNG.DataProviderDemo2" />
-        <item itemvalue="TestNG.DataProviderDemo1.loginTest" />
       </list>
     </recent_temporary>
   </component>
