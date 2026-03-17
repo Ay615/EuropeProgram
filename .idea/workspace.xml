@@ -1,8 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
   <component name="ChangeListManager">
-    <list default="true" id="de8872db-6b72-476b-8cc7-ba88fcf01fc2" name="Default Changelist" comment="File">
+    <list default="true" id="de8872db-6b72-476b-8cc7-ba88fcf01fc2" name="Default Changelist" comment="cubecart  Add and Delete customer Test parallel">
+      <change afterPath="$PROJECT_DIR$/cubecart-regression-test.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/parallel-test.xml" beforeDir="false" afterPath="$PROJECT_DIR$/parallel-test.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/parallelTest-cubecart-login-addCustomer.xml" beforeDir="false" afterPath="$PROJECT_DIR$/parallelTest-cubecart-login-addCustomer.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/advanceactionsdemo/AdvanceActionsDemo.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/advanceactionsdemo/AdvanceActionsDemo.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/cubecarttestng/CustomerPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/cubecarttestng/CustomerPage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/cubecarttestng/TestPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/cubecarttestng/TestPage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/test-output/emailable-report.html" beforeDir="false" afterPath="$PROJECT_DIR$/test-output/emailable-report.html" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -12,142 +22,161 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
-        <option value="Enum" />
         <option value="Interface" />
+        <option value="Enum" />
         <option value="Class" />
       </list>
     </option>
   </component>
   <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="master" />
+      </map>
+    </option>
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
     <option name="ROOT_SYNC" value="DONT_SYNC" />
   </component>
-  <component name="MavenImportPreferences">
-    <option name="importingSettings">
-      <MavenImportingSettings>
-        <option name="importAutomatically" value="true" />
-      </MavenImportingSettings>
-    </option>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
   </component>
   <component name="ProjectId" id="1i3LA3B5UNw0UVyxQuNnmAazHDW" />
   <component name="ProjectLevelVcsManager">
+    <OptionsSetting value="false" id="Update" />
     <ConfirmationsSetting value="2" id="Add" />
   </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
-    <option name="showExcludedFiles" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">
-    <property name="ASKED_ADD_EXTERNAL_FILES" value="true" />
-    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
-    <property name="SHARE_PROJECT_CONFIGURATION_FILES" value="true" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$/testdata" />
-    <property name="project.structure.last.edited" value="Modules" />
-    <property name="project.structure.proportion" value="0.15" />
-    <property name="project.structure.side.proportion" value="0.2" />
-    <property name="settings.editor.selected.configurable" value="preferences.pluginManager" />
-  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
+  }
+}</component>
   <component name="RecentsManager">
-    <key name="MoveFile.RECENT_KEYS">
-      <recent name="C:\Users\Aynigar\projects\SeleniumJavaTests\test-Result" />
-    </key>
-    <key name="CopyClassDialog.RECENTS_KEY">
-      <recent name="com.unitedcoder.json" />
-      <recent name="com.unitedcoder.excel" />
-      <recent name="com.unitedcoder.csv" />
-      <recent name="com.unitedcoder.configutility" />
-      <recent name="com.seleniummaster.conditions" />
-    </key>
     <key name="CopyFile.RECENT_KEYS">
       <recent name="C:\Users\Aynigar\projects\SeleniumJavaTests\testdata" />
       <recent name="C:\Users\Aynigar\projects\SeleniumJavaTests" />
       <recent name="C:\Users\Aynigar\projects\SeleniumJavaTests\test-Result" />
     </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Aynigar\projects\SeleniumJavaTests\test-Result" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="pageobjectdesignpattern" />
+      <recent name="testngframework" />
+      <recent name="junittestingframework" />
+      <recent name="com.unitedcoder.json" />
+      <recent name="com.unitedcoder.excel" />
+    </key>
   </component>
-  <component name="RunManager" selected="Application.StreamApiFunctions">
-    <configuration name="CommonFunctionInStreamApi" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.unitedcoder.streamapi.CommonFunctionInStreamApi" />
+  <component name="RunManager" selected="TestNG./Users/ismetsasaq/IdeaProjects/EuropeProgram-Ismet.Samsaq/parallel-test.xml">
+    <configuration name="AdvanceActionsDemo (2)" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="SeleniumJavaTests" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.unitedcoder.streamapi.*" />
+          <option name="PATTERN" value="advanceactionsdemo.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
+      <option name="PACKAGE_NAME" value="advanceactionsdemo" />
+      <option name="MAIN_CLASS_NAME" value="advanceactionsdemo.AdvanceActionsDemo" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="ConsumerAndSupplier" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.unitedcoder.lambdaexpression.ConsumerAndSupplier" />
+    <configuration name="AdvanceActionsDemo.multipleWindowTest" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="SeleniumJavaTests" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.unitedcoder.lambdaexpression.*" />
+          <option name="PATTERN" value="advanceactionsdemo.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
+      <option name="PACKAGE_NAME" value="advanceactionsdemo" />
+      <option name="MAIN_CLASS_NAME" value="advanceactionsdemo.AdvanceActionsDemo" />
+      <option name="METHOD_NAME" value="multipleWindowTest" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="FilterDemo1" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.unitedcoder.streamapi.FilterDemo1" />
+    <configuration name="AdvanceActionsDemo.testHyperLinks" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="SeleniumJavaTests" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.unitedcoder.streamapi.*" />
+          <option name="PATTERN" value="advanceactionsdemo.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
+      <option name="PACKAGE_NAME" value="advanceactionsdemo" />
+      <option name="MAIN_CLASS_NAME" value="advanceactionsdemo.AdvanceActionsDemo" />
+      <option name="METHOD_NAME" value="testHyperLinks" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="MapDemo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.unitedcoder.streamapi.MapDemo" />
+    <configuration name="TestPage" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="SeleniumJavaTests" />
       <extension name="coverage">
         <pattern>
-          <option name="PATTERN" value="com.unitedcoder.streamapi.*" />
+          <option name="PATTERN" value="cubecarttestng.*" />
           <option name="ENABLED" value="true" />
         </pattern>
       </extension>
+      <option name="PACKAGE_NAME" value="cubecarttestng" />
+      <option name="MAIN_CLASS_NAME" value="cubecarttestng.TestPage" />
+      <option name="TEST_OBJECT" value="CLASS" />
+      <properties />
+      <listeners />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="StreamApiFunctions" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="com.unitedcoder.streamapi.StreamApiFunctions" />
+    <configuration name="/Users/ismetsasaq/IdeaProjects/EuropeProgram-Ismet.Samsaq/parallel-test.xml" type="TestNG" temporary="true" nameIsGenerated="true">
       <module name="SeleniumJavaTests" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.unitedcoder.streamapi.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
+      <option name="SUITE_NAME" value="$PROJECT_DIR$/parallel-test.xml" />
+      <option name="TEST_OBJECT" value="SUITE" />
+      <properties />
+      <listeners />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
     <list>
-      <item itemvalue="Application.ConsumerAndSupplier" />
-      <item itemvalue="Application.FilterDemo1" />
-      <item itemvalue="Application.MapDemo" />
-      <item itemvalue="Application.CommonFunctionInStreamApi" />
-      <item itemvalue="Application.StreamApiFunctions" />
+      <item itemvalue="TestNG.AdvanceActionsDemo (2)" />
+      <item itemvalue="TestNG.AdvanceActionsDemo.multipleWindowTest" />
+      <item itemvalue="TestNG.AdvanceActionsDemo.testHyperLinks" />
+      <item itemvalue="TestNG./Users/ismetsasaq/IdeaProjects/EuropeProgram-Ismet.Samsaq/parallel-test.xml" />
+      <item itemvalue="TestNG.TestPage" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.StreamApiFunctions" />
-        <item itemvalue="Application.CommonFunctionInStreamApi" />
-        <item itemvalue="Application.MapDemo" />
-        <item itemvalue="Application.FilterDemo1" />
-        <item itemvalue="Application.ConsumerAndSupplier" />
+        <item itemvalue="TestNG./Users/ismetsasaq/IdeaProjects/EuropeProgram-Ismet.Samsaq/parallel-test.xml" />
+        <item itemvalue="TestNG.AdvanceActionsDemo (2)" />
+        <item itemvalue="TestNG.AdvanceActionsDemo.multipleWindowTest" />
+        <item itemvalue="TestNG.TestPage" />
+        <item itemvalue="TestNG.AdvanceActionsDemo.testHyperLinks" />
       </list>
     </recent_temporary>
   </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="SvnConfiguration">
     <configuration />
   </component>
@@ -158,83 +187,6 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1601131181857</updated>
-    </task>
-    <task id="LOCAL-00007" summary="Tax">
-      <created>1602929760830</created>
-      <option name="number" value="00007" />
-      <option name="presentableId" value="LOCAL-00007" />
-      <option name="project" value="LOCAL" />
-      <updated>1602929760830</updated>
-    </task>
-    <task id="LOCAL-00008" summary="Tax">
-      <created>1602929962629</created>
-      <option name="number" value="00008" />
-      <option name="presentableId" value="LOCAL-00008" />
-      <option name="project" value="LOCAL" />
-      <updated>1602929962629</updated>
-    </task>
-    <task id="LOCAL-00009" summary="Tax">
-      <created>1602930160018</created>
-      <option name="number" value="00009" />
-      <option name="presentableId" value="LOCAL-00009" />
-      <option name="project" value="LOCAL" />
-      <updated>1602930160018</updated>
-    </task>
-    <task id="LOCAL-00010" summary="Tax">
-      <created>1602930228448</created>
-      <option name="number" value="00010" />
-      <option name="presentableId" value="LOCAL-00010" />
-      <option name="project" value="LOCAL" />
-      <updated>1602930228448</updated>
-    </task>
-    <task id="LOCAL-00011" summary="loop">
-      <created>1602953880559</created>
-      <option name="number" value="00011" />
-      <option name="presentableId" value="LOCAL-00011" />
-      <option name="project" value="LOCAL" />
-      <updated>1602953880560</updated>
-    </task>
-    <task id="LOCAL-00012" summary="loop">
-      <created>1603049859145</created>
-      <option name="number" value="00012" />
-      <option name="presentableId" value="LOCAL-00012" />
-      <option name="project" value="LOCAL" />
-      <updated>1603049859145</updated>
-    </task>
-    <task id="LOCAL-00013" summary="loop">
-      <created>1603382622961</created>
-      <option name="number" value="00013" />
-      <option name="presentableId" value="LOCAL-00013" />
-      <option name="project" value="LOCAL" />
-      <updated>1603382622961</updated>
-    </task>
-    <task id="LOCAL-00014" summary="loop">
-      <created>1603393326780</created>
-      <option name="number" value="00014" />
-      <option name="presentableId" value="LOCAL-00014" />
-      <option name="project" value="LOCAL" />
-      <updated>1603393326780</updated>
-    </task>
-    <task id="LOCAL-00015" summary="loop">
-      <created>1603393515450</created>
-      <option name="number" value="00015" />
-      <option name="presentableId" value="LOCAL-00015" />
-      <option name="project" value="LOCAL" />
-      <updated>1603393515450</updated>
-    </task>
-    <task id="LOCAL-00016" summary="collections">
-      <created>1603556345225</created>
-      <option name="number" value="00016" />
-      <option name="presentableId" value="LOCAL-00016" />
-      <option name="project" value="LOCAL" />
-      <updated>1603556345225</updated>
-    </task>
-    <task id="LOCAL-00017" summary="collections">
-      <created>1603825545760</created>
-      <option name="number" value="00017" />
-      <option name="presentableId" value="LOCAL-00017" />
-      <option name="project" value="LOCAL" />
-      <updated>1603825545760</updated>
     </task>
     <task id="LOCAL-00018" summary="collections">
       <created>1604169164662</created>
@@ -502,10 +454,99 @@
       <option name="project" value="LOCAL" />
       <updated>1609001768927</updated>
     </task>
-    <option name="localTasksCounter" value="56" />
+    <task id="LOCAL-00056" summary="JUnit Test Framework Design">
+      <created>1731101047104</created>
+      <option name="number" value="00056" />
+      <option name="presentableId" value="LOCAL-00056" />
+      <option name="project" value="LOCAL" />
+      <updated>1731101047105</updated>
+    </task>
+    <task id="LOCAL-00057" summary="JUnit Test Framework Design">
+      <created>1731250825089</created>
+      <option name="number" value="00057" />
+      <option name="presentableId" value="LOCAL-00057" />
+      <option name="project" value="LOCAL" />
+      <updated>1731250825090</updated>
+    </task>
+    <task id="LOCAL-00058" summary="TestNG Annotation and attributes.">
+      <created>1731272384025</created>
+      <option name="number" value="00058" />
+      <option name="presentableId" value="LOCAL-00058" />
+      <option name="project" value="LOCAL" />
+      <updated>1731272384025</updated>
+    </task>
+    <task id="LOCAL-00059" summary="TestNG Annotation and attributes.">
+      <created>1731477763029</created>
+      <option name="number" value="00059" />
+      <option name="presentableId" value="LOCAL-00059" />
+      <option name="project" value="LOCAL" />
+      <updated>1731477763029</updated>
+    </task>
+    <task id="LOCAL-00060" summary="mahara login">
+      <created>1731580615135</created>
+      <option name="number" value="00060" />
+      <option name="presentableId" value="LOCAL-00060" />
+      <option name="project" value="LOCAL" />
+      <updated>1731580615135</updated>
+    </task>
+    <task id="LOCAL-00061" summary="TestNG Annotation and attributes.">
+      <created>1732523077265</created>
+      <option name="number" value="00061" />
+      <option name="presentableId" value="LOCAL-00061" />
+      <option name="project" value="LOCAL" />
+      <updated>1732523077265</updated>
+    </task>
+    <task id="LOCAL-00062" summary="TestNG Annotation and attributes.">
+      <created>1732532731951</created>
+      <option name="number" value="00062" />
+      <option name="presentableId" value="LOCAL-00062" />
+      <option name="project" value="LOCAL" />
+      <updated>1732532731951</updated>
+    </task>
+    <task id="LOCAL-00063" summary="TestNG Annotation and attributes.">
+      <created>1732619464452</created>
+      <option name="number" value="00063" />
+      <option name="presentableId" value="LOCAL-00063" />
+      <option name="project" value="LOCAL" />
+      <updated>1732619464453</updated>
+    </task>
+    <task id="LOCAL-00064" summary="TestNG Annotation and attributes.">
+      <created>1732873833847</created>
+      <option name="number" value="00064" />
+      <option name="presentableId" value="LOCAL-00064" />
+      <option name="project" value="LOCAL" />
+      <updated>1732873833847</updated>
+    </task>
+    <task id="LOCAL-00065" summary="TestNG Annotation and attributes.Actions">
+      <created>1734455749322</created>
+      <option name="number" value="00065" />
+      <option name="presentableId" value="LOCAL-00065" />
+      <option name="project" value="LOCAL" />
+      <updated>1734455749322</updated>
+    </task>
+    <task id="LOCAL-00066" summary="TestNG Annotation and attributes.Actions">
+      <created>1736312897103</created>
+      <option name="number" value="00066" />
+      <option name="presentableId" value="LOCAL-00066" />
+      <option name="project" value="LOCAL" />
+      <updated>1736312897104</updated>
+    </task>
+    <option name="localTasksCounter" value="67" />
     <servers />
   </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
   <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
     <MESSAGE value="First commit" />
     <MESSAGE value="Updates" />
     <MESSAGE value="homework1" />
@@ -517,85 +558,11 @@
     <MESSAGE value="dropDown" />
     <MESSAGE value="Automation design" />
     <MESSAGE value="File" />
-    <option name="LAST_COMMIT_MESSAGE" value="File" />
-  </component>
-  <component name="WindowStateProjectService">
-    <state x="36" y="0" key="#com.intellij.execution.impl.EditConfigurationsDialog" timestamp="1605811547921">
-      <screen x="0" y="0" width="1280" height="680" />
-    </state>
-    <state x="36" y="0" key="#com.intellij.execution.impl.EditConfigurationsDialog/0.0.1280.680@0.0.1280.680" timestamp="1605811547921" />
-    <state x="385" y="150" key="#com.intellij.fileTypes.FileTypeChooser" timestamp="1607162895966">
-      <screen x="0" y="0" width="1280" height="680" />
-    </state>
-    <state x="385" y="150" key="#com.intellij.fileTypes.FileTypeChooser/0.0.1280.680@0.0.1280.680" timestamp="1607162895966" />
-    <state x="445" y="33" key="#com.intellij.ide.util.MemberChooser" timestamp="1608372795036">
-      <screen x="0" y="0" width="1280" height="680" />
-    </state>
-    <state x="445" y="33" key="#com.intellij.ide.util.MemberChooser/0.0.1280.680@0.0.1280.680" timestamp="1608372795036" />
-    <state x="311" y="128" key="#com.intellij.ide.util.TreeClassChooserDialog" timestamp="1602178113929">
-      <screen x="0" y="0" width="1280" height="680" />
-    </state>
-    <state x="311" y="128" key="#com.intellij.ide.util.TreeClassChooserDialog/0.0.1280.680@0.0.1280.680" timestamp="1602178113929" />
-    <state x="441" y="209" width="405" height="266" key="#com.intellij.refactoring.move.moveClassesOrPackages.MoveClassesOrPackagesDialog.classes" timestamp="1605037407782">
-      <screen x="0" y="0" width="1280" height="680" />
-    </state>
-    <state x="441" y="209" width="405" height="266" key="#com.intellij.refactoring.move.moveClassesOrPackages.MoveClassesOrPackagesDialog.classes/0.0.1280.680@0.0.1280.680" timestamp="1605037407782" />
-    <state x="238" y="0" key="CommitChangelistDialog2" timestamp="1609436469229">
-      <screen x="0" y="0" width="1280" height="680" />
-    </state>
-    <state x="238" y="0" key="CommitChangelistDialog2/0.0.1280.680@0.0.1280.680" timestamp="1609436469229" />
-    <state width="1237" height="218" key="GridCell.Tab.0.bottom" timestamp="1608398048712">
-      <screen x="0" y="0" width="1280" height="680" />
-    </state>
-    <state width="1237" height="218" key="GridCell.Tab.0.bottom/0.0.1280.680@0.0.1280.680" timestamp="1608398048712" />
-    <state width="1237" height="218" key="GridCell.Tab.0.center" timestamp="1608398048712">
-      <screen x="0" y="0" width="1280" height="680" />
-    </state>
-    <state width="1237" height="218" key="GridCell.Tab.0.center/0.0.1280.680@0.0.1280.680" timestamp="1608398048712" />
-    <state width="1237" height="218" key="GridCell.Tab.0.left" timestamp="1608398048712">
-      <screen x="0" y="0" width="1280" height="680" />
-    </state>
-    <state width="1237" height="218" key="GridCell.Tab.0.left/0.0.1280.680@0.0.1280.680" timestamp="1608398048712" />
-    <state width="1237" height="218" key="GridCell.Tab.0.right" timestamp="1608398048712">
-      <screen x="0" y="0" width="1280" height="680" />
-    </state>
-    <state width="1237" height="218" key="GridCell.Tab.0.right/0.0.1280.680@0.0.1280.680" timestamp="1608398048712" />
-    <state width="1237" height="193" key="GridCell.Tab.1.bottom" timestamp="1608063988815">
-      <screen x="0" y="0" width="1280" height="680" />
-    </state>
-    <state width="1237" height="193" key="GridCell.Tab.1.bottom/0.0.1280.680@0.0.1280.680" timestamp="1608063988815" />
-    <state width="1237" height="193" key="GridCell.Tab.1.center" timestamp="1608063988814">
-      <screen x="0" y="0" width="1280" height="680" />
-    </state>
-    <state width="1237" height="193" key="GridCell.Tab.1.center/0.0.1280.680@0.0.1280.680" timestamp="1608063988814" />
-    <state width="1237" height="193" key="GridCell.Tab.1.left" timestamp="1608063988814">
-      <screen x="0" y="0" width="1280" height="680" />
-    </state>
-    <state width="1237" height="193" key="GridCell.Tab.1.left/0.0.1280.680@0.0.1280.680" timestamp="1608063988814" />
-    <state width="1237" height="193" key="GridCell.Tab.1.right" timestamp="1608063988814">
-      <screen x="0" y="0" width="1280" height="680" />
-    </state>
-    <state width="1237" height="193" key="GridCell.Tab.1.right/0.0.1280.680@0.0.1280.680" timestamp="1608063988814" />
-    <state x="175" y="0" key="Maven.ArtifactSearchDialog" timestamp="1607778020858">
-      <screen x="0" y="0" width="1280" height="680" />
-    </state>
-    <state x="175" y="0" key="Maven.ArtifactSearchDialog/0.0.1280.680@0.0.1280.680" timestamp="1607778020858" />
-    <state x="94" y="0" key="SettingsEditor" timestamp="1607777010828">
-      <screen x="0" y="0" width="1280" height="680" />
-    </state>
-    <state x="94" y="0" key="SettingsEditor/0.0.1280.680@0.0.1280.680" timestamp="1607777010828" />
-    <state x="232" y="76" key="Vcs.Push.Dialog.v2" timestamp="1609001773700">
-      <screen x="0" y="0" width="1280" height="680" />
-    </state>
-    <state x="232" y="76" key="Vcs.Push.Dialog.v2/0.0.1280.680@0.0.1280.680" timestamp="1609001773700" />
-    <state x="164" y="0" key="com.intellij.openapi.editor.actions.MultiplePasteAction$ClipboardContentChooser" timestamp="1603555427584">
-      <screen x="0" y="0" width="1280" height="680" />
-    </state>
-    <state x="164" y="0" key="com.intellij.openapi.editor.actions.MultiplePasteAction$ClipboardContentChooser/0.0.1280.680@0.0.1280.680" timestamp="1603555427584" />
-    <state x="362" y="258" key="vcs.readOnlyHandler.ReadOnlyStatusDialog" timestamp="1606840083809">
-      <screen x="0" y="0" width="1280" height="680" />
-    </state>
-    <state x="362" y="258" key="vcs.readOnlyHandler.ReadOnlyStatusDialog/0.0.1280.680@0.0.1280.680" timestamp="1606840083809" />
+    <MESSAGE value="JUnit Test Framework Design" />
+    <MESSAGE value="mahara login" />
+    <MESSAGE value="TestNG Annotation and attributes." />
+    <MESSAGE value="TestNG Annotation and attributes.Actions" />
+    <option name="LAST_COMMIT_MESSAGE" value="TestNG Annotation and attributes.Actions" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
@@ -605,6 +572,20 @@
           <line>14</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/unitedcoder/loops/ForLoop1.java</url>
+          <line>8</line>
+          <option name="timeStamp" value="2" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/testngframework/DataProviderDemo2.java</url>
+          <line>16</line>
+          <option name="timeStamp" value="6" />
+        </line-breakpoint>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="java.lang.IllegalStateException" package="java.lang" />
+          <option name="timeStamp" value="3" />
+        </breakpoint>
       </breakpoints>
     </breakpoint-manager>
   </component>
